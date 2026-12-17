@@ -1,0 +1,2 @@
+import type { Config } from 'tailwindcss';
+export default { content: ['./src/**/*.{js,ts,jsx,tsx,mdx}'], theme: { extend: { colors: { sage: { 50:'#f3f7f1',100:'#e6eee2',200:'#d1dfca',500:'#6f8f72',600:'#55785d',700:'#3f6048',800:'#294a35' } } } }, plugins: [] } satisfies Config;
