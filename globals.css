@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f8f4;color:#243329;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+.card{background:#fff;border:1px solid #e7ece4;border-radius:18px;box-shadow:0 4px 18px rgba(36,51,41,.035)}
+.field{width:100%;border:1px solid #dfe7dc;border-radius:11px;padding:10px 12px;background:#fff;color:#243329;outline:none}
+.field:focus{border-color:#6f8f72;box-shadow:0 0 0 3px #6f8f721c}
+.btn{border-radius:11px;padding:10px 14px;font-weight:650;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn-primary{background:#55785d;color:#fff}.btn-primary:hover{background:#3f6048}
+.btn-soft{background:#edf3ea;color:#3f6048}.btn-danger{background:#fff0ed;color:#b94d3c}
+.navitem{display:flex;align-items:center;gap:11px;padding:11px 13px;border-radius:11px;color:#617064;font-weight:550;width:100%;text-align:left}
+.navitem.active,.navitem:hover{background:#eaf1e7;color:#3f6048}
+table{width:100%;border-collapse:collapse}th,td{padding:13px 14px;text-align:left;border-bottom:1px solid #edf0eb;font-size:13px}th{color:#718074;font-weight:650;background:#fafbf9}
+@media(max-width:760px){.desktop-sidebar{display:none}.mobile-scroll{overflow-x:auto}.mobile-scroll table{min-width:650px}}
